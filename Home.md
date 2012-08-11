@@ -5,7 +5,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 * [Discussion](http://forums.puremvc.org/index.php?board=89.0)
 
 ## Status
-Production - [Version 1.1](https://github.com/PureMVC/puremvc-perl-standard-framework/blob/master/version.txt)
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-perl-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Perl](http://en.wikipedia.org/wiki/Perl)
